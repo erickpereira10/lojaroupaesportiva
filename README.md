@@ -32,3 +32,5 @@ Para vender de verdade, implemente autenticação, banco de dados e armazenament
 - `index.html`: páginas e modais
 - `style.css`: design e responsividade
 - `script.js`: catálogo, carrinho e painel local
+
+<img width="1366" height="492" alt="image" src="https://github.com/user-attachments/assets/454534ae-a412-49e9-a9a3-30f22ed4ca14" />
